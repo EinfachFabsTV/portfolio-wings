@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-wings",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Schlanker Agent für die zentrale Steuerung von Servern über das projects.orfabs.de Dashboard.",
+  "scripts": {
+    "start": "node index.mjs"
+  }
+}
